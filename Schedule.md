@@ -1,3 +1,3 @@
-[[images/schedule1.png]]
+[[images/schedule1.PNG]]
 
-[[images/schedule2.png]]
+[[images/schedule2.PNG]]
