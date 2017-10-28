@@ -23,3 +23,5 @@ Welcome to the MusicCast wiki!
 - University : Gachon
 - Major : Software
 - Student_ID : 201635843
+
+[[images/role.png]]
