@@ -13,7 +13,7 @@ Welcome to the MusicCast wiki!
 - Student_ID : 201635823
 
 # Anyeseu Oh
-> damin0920@naver.com
+> damin0912@naver.com
 - University : Gachon
 - Major : Software
 - Student_ID : 201635826
@@ -23,3 +23,5 @@ Welcome to the MusicCast wiki!
 - University : Gachon
 - Major : Software
 - Student_ID : 201635843
+
+[[images/role.png]]
