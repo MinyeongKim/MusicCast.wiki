@@ -24,4 +24,4 @@ Welcome to the MusicCast wiki!
 - Major : Software
 - Student_ID : 201635843
 
-[[images/role.png]]
+[[images/role.PNG]]
