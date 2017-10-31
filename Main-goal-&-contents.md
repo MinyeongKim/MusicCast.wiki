@@ -1,5 +1,7 @@
 # Main Goal
 
+'MusicCast' offers a platform to share special music
+
 - User's perspective
   : Can search and listen to special music easily.
 - Composer's perspective
