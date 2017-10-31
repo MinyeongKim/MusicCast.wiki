@@ -4,4 +4,4 @@ MusicCast is a combination of two words 'Music' and 'Broadcast'.
 
 
 
-[[images/main.PNG]]
+[[images/main.png]]
