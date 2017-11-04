@@ -1,4 +1,4 @@
-# Main Goal [[images/musical_symbols.png]]
+# Main Goal [[images/musical_symbols.png | height = 100px | width = 100px]]
 
 'MusicCast' offers a platform to share special music
 
