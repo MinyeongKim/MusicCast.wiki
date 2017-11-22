@@ -1,7 +1,7 @@
-Welcome to the MusicCast wiki!
+🎧 Welcome to the MusicCast wiki!
 
-MusicCast is a combination of two words 'Music' and 'Broadcast'.
+🎧 MusicCast is a combination of two words 'Music' and 'Broadcast'.
 
 
 
-[[images/title.png]]
+[[images/TeamTitle.PNG]]
