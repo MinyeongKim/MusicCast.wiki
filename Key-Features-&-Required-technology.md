@@ -1,4 +1,4 @@
-# Key Features
+# 🌠 Key Features
 * Video streaming (not live broadcast)
 * Always listen to music
 * Constant comment using board
@@ -6,7 +6,7 @@
 * Composers have their own page for communicating with their fans.
 * Users can find and listen to music they prefer
 
-# Required technology
+# 🌠 Required technology
 * HTML, JAVASCRIPT, CSS : For webpage event & design
 * DATABASE : For data
 * PHP : For building Server-Client environment / 
