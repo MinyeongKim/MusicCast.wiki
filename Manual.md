@@ -92,7 +92,7 @@ In the individual page, you can see many videos which composer upload whether yo
 
 Composer can upload, modify and delete videos.
 
-## write
+## 🌹 write
 
 In your page, click a 'write' button.
 
@@ -114,7 +114,7 @@ But if you are not composer, you can't upload video.
 
 [[images/user_write.png]]
 
-## modify
+## 🌹 modify
 If you want to modify a post which you uploaded earlier, click a 'modify' button.
 
 [[images/post_origin.png]]
@@ -128,7 +128,7 @@ Then the post is modified.
 [[images/modify_list.png]]
 
 
-## delete
+## 🌹 delete
 If you want to delete a post which you uploaded earlier, click a 'delete' button.
 
 [[images/post_origin.png]]
@@ -139,6 +139,7 @@ Then the post is deleted.
 
 [[images/delete_list.png]]
 
+# 🎧 timeline
 
 # 🎧 Home
 
