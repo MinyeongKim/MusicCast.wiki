@@ -1,0 +1,82 @@
+# login page
+If you connect to 'NARINATO', you will see login page
+In this page, you can login or join to 'NARINATO'
+// login page image
+
+# Join page
+If you click a 'join' button, you can write down information. Then, you can join to 'NARINATO'
+// join page image
+
+# Home page
+If you log in page, you will see 'Home page'
+If you want to log out, click a 'logout' button!
+
+You can successfully log out.
+// logout page image
+
+There are 4 category such as 'Home', 'Ranking', 'Video', 'Composer' and search bar.
+// home page image
+
+# Search video
+Search by title of the video or name of composers.
+// search bar image
+
+Then you will see a video list with that name.
+// search bar result image
+
+If you click a video which you want to see, you can see that video. (But I'll explain later)
+
+# Raking
+The first page I'm going to explain is this.
+Many videos are ordered by 'hits'
+If your video has a high hits, you can let more people know you.
+// ranking image
+
+# Video
+In this page, you can search video too.
+When composers upload video, they set their video's category.
+You can search video using 'category'.
+(There are many categories like 'cheer', 'Anger', 'Dear', ... etc)
+// search page image
+
+If you select a category, just click a 'search' button.
+Then, you can see video list which have that category.
+If you like any video in the list, you can click on them to view them.
+// search page result image
+
+# Composer
+You can randomly get recommended for several composers.
+If you click any composer, individual page of the composer who you click will show.
+// composer page image
+
+# Individual page
+This page is not visible in any category.
+But you can access the individual page of the composer who you like anywhere.
+If you are not composer, you can access the individual page which any composer has through search or following composers.
+If you are composer, you can access your page directly anywhere.
+Just click 'composer'.
+// Home_forComposer image
+
+Then move individual page of you.
+In the individual page, you can see many videos which composer upload whether you are just user or composer.
+// individual image
+
+Composer can upload, modify and delete videos.
+In your page, click a 'write' button.
+
+Find a video which you want to upload at page and upload it.
+// composer_write_video image
+
+Then, write contents and select category.
+If you've finished writing it, click a 'submit' button.
+// composer_write_post image
+
+A new video is uploaded at page.
+// composer_write_result image
+
+But if you are not composer, you can't upload video.
+// user write image
+
+# Home
+
+
