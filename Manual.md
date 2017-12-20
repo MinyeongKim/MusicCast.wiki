@@ -1,12 +1,12 @@
 # 🎧 login page
 If you connect to 'NARINATO', you will see login page
 In this page, you can login or join to 'NARINATO'
-<br>
+
 [[images/login.png]]
 
 # 🎧 Join page
 If you click a 'join' button, you can write down information. Then, you can join to 'NARINATO'
-<br>
+
 [[images/join.png]]
 
 # 🎧 Home page
