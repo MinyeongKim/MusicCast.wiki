@@ -5,6 +5,8 @@ In this page, you can login or join to 'NARINATO'
 
 [[images/login.png]]
 
+If you try to access 'Home' page without logging in, you will be returned to the login page.
+
 # 🎧 Join
 If you click a 'join' button, you can write down information. 
 
