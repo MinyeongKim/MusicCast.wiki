@@ -1,21 +1,21 @@
-# ❤️ login page
+# 🎧 login page
 If you connect to 'NARINATO', you will see login page
 In this page, you can login or join to 'NARINATO'
 [[images/login.png]]
 
-# Join page
+# 🎧 Join page
 If you click a 'join' button, you can write down information. Then, you can join to 'NARINATO'
 [[images/join.png]]
 
-# Home page
+# 🎧 Home page
 If you log in page, you will see 'Home page'
 If you want to log out, click a 'logout' button!
 
 You can successfully log out.
-// logout page image
+[[images/logout.JPG]]
 
 There are 4 category such as 'Home', 'Ranking', 'Video', 'Composer' and search bar.
-// home page image
+[[images/Home.png]]
 
 # Search video
 Search by title of the video or name of composers.
