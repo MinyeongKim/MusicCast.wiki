@@ -18,7 +18,7 @@ There are 4 category such as 'Home', 'Ranking', 'Video', 'Composer' and search b
 // home page image
 
 # Search video
-Search by title.
+Search by title of the video or name of composers.
 // search bar image
 
 Then you will see a video list with that name.
@@ -28,5 +28,31 @@ If you click a video which you want to see, you can see that video. (But I'll ex
 
 # Raking
 The first page I'm going to explain is this.
-//
+Many videos are ordered by 'hits'
+If your video has a high hits, you can let more people know you.
+// ranking image
+
+# Video
+In this page, you can search video too.
+When composers upload video, they set their video's category.
+You can search video using 'category'.
+(There are many categories like 'cheer', 'Anger', 'Dear', ... etc)
+// search page image
+
+If you select a category, just click a 'search' button.
+Then, you can see video list which have that category.
+If you like any video in the list, you can click on them to view them.
+// search page result image
+
+# Composer
+You can randomly get recommended for several composers.
+If you click any composer, individual page of the composer who you click will show.
+// composer page image
+
+# Individual page
+This page is not visible in any category.
+But you can access the individual page of the composer who you like anywhere.
+
+
+
 
