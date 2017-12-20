@@ -1,18 +1,18 @@
-# 🎧 login page
+# 🎧 login
 If you connect to 'NARINATO', you will see login page
 
 In this page, you can login or join to 'NARINATO'
 
 [[images/login.png]]
 
-# 🎧 Join page
+# 🎧 Join
 If you click a 'join' button, you can write down information. 
 
 Then, you can join to 'NARINATO'
 
 [[images/join.png]]
 
-# 🎧 Home page
+# 🎧 Home
 If you log in page, you will see 'Home page'
 
 If you want to log out, click a 'logout' button!
@@ -161,7 +161,7 @@ click 'Timeline' to access composers' timeline page.
 
 write contents to leave a meesage.
 
-click a 'submit' button after finish writing.
+click a 'write' button after finish writing.
 
 [[images/timeline_write.png]]
 
@@ -169,7 +169,9 @@ Then, the message which you leave is added to timeline.
 
 [[images/timeline_result.png]]
 
+## 🌹 Play video
+Actually you can watch video anywhere through 'Ranking', 'Search' or 'Composer's individual page'.
 
-# 🎧 Home
+[[images/timeline_result.png]]
 
 
