@@ -58,6 +58,7 @@ You can randomly get recommended for several composers.
 If you click any composer, individual page of the composer who you click will show.
 
 [[images/composer.png]]
+[[images/composer.png]]
 
 # Individual page
 This page is not visible in any category.
