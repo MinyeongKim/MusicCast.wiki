@@ -1,4 +1,4 @@
-# 🎧 login page
+# ❤️ login page
 If you connect to 'NARINATO', you will see login page
 In this page, you can login or join to 'NARINATO'
 [[images/login.png]]
