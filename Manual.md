@@ -21,7 +21,7 @@ There are 4 category such as 'Home', 'Ranking', 'Video', 'Composer' and search b
 
 [[images/Home.png]]
 
-# Search video
+# 🎧 Search video
 Search by title of the video or name of composers.
 
 [[images/search_bar.png]]
@@ -32,14 +32,14 @@ Then you will see a video list with that name.
 
 If you click a video which you want to see, you can see that video. (But I'll explain later)
 
-# Raking
+# 🎧 Raking
 The first page I'm going to explain is this.
 Many videos are ordered by 'hits'
 If your video has a high hits, you can let more people know you.
 
 [[images/Ranking.JPG]]
 
-# Video
+# 🎧 Video
 In this page, you can search video too.
 When composers upload video, they set their video's category.
 You can search video using 'category'.
@@ -53,13 +53,13 @@ If you like any video in the list, you can click on them to view them.
 
 [[images/search_page_result.png]]
 
-# Composer
+# 🎧 Composer
 You can randomly get recommended for several composers.
 If you click any composer, individual page of the composer who you click will show.
 
 [[images/composer_origin.png]]
 
-# Individual page
+# 🎧 Individual page
 This page is not visible in any category.
 But you can access the individual page of the composer who you like anywhere.
 If you are not composer, you can access the individual page which any composer has through search or following composers.
@@ -74,6 +74,9 @@ In the individual page, you can see many videos which composer upload whether yo
 [[images/individual.png]]
 
 Composer can upload, modify and delete videos.
+
+## write
+
 In your page, click a 'write' button.
 
 Find a video which you want to upload at page and upload it.
@@ -93,8 +96,32 @@ But if you are not composer, you can't upload video.
 
 [[images/user_write.png]]
 
-## write
+## modify
+If you want to modify a post which you uploaded earlier, click a 'modify' button.
 
-# Home
+[[images/post_origin.png]]
+
+modify title, contents or category
+
+[[images/modify_content.png]]
+
+Then the post is modified.
+
+[[images/modify_list.png]]
+
+
+## delete
+If you want to delete a post which you uploaded earlier, click a 'delete' button.
+
+[[images/post_origin.png]]
+
+[[images/delete_post.png]]
+
+Then the post is deleted.
+
+[[images/delete_list.png]]
+
+
+# 🎧 Home
 
 
