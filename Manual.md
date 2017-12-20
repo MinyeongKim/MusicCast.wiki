@@ -19,10 +19,10 @@ There are 4 category such as 'Home', 'Ranking', 'Video', 'Composer' and search b
 
 # Search video
 Search by title of the video or name of composers.
-// search bar image
+[[images/search_bar.png]]
 
 Then you will see a video list with that name.
-// search bar result image
+[[images/search_bar_result.png]]
 
 If you click a video which you want to see, you can see that video. (But I'll explain later)
 
@@ -30,7 +30,7 @@ If you click a video which you want to see, you can see that video. (But I'll ex
 The first page I'm going to explain is this.
 Many videos are ordered by 'hits'
 If your video has a high hits, you can let more people know you.
-// ranking image
+[[images/Ranking.JPG]]
 
 # Video
 In this page, you can search video too.
