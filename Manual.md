@@ -67,8 +67,12 @@ In your page, click a 'write' button.
 Find a video which you want to upload at page and upload it.
 // composer_write_video image
 
-Then, write content
+Then, write contents and select category.
+If you've finished writing it, click a 'submit' button.
 // composer_write_post image
+
+A new video is uploaded at page.
+// composer_write_result image
 
 But if you are not composer, you can't upload video.
 // user write image
