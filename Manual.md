@@ -139,7 +139,22 @@ Then the post is deleted.
 
 [[images/delete_list.png]]
 
-# 🎧 timeline
+## 🌹 follow
+You can follow a composer who you like.
+
+If you want to follow the composer, click a 'Follow' button.
+
+Then, the composer is added to your follow list.
+
+[[images/do_follow.png]]
+
+You can check your follow list at 'Home' page
+
+[[images/follow_list.png]]
+
+## 🌹 timeline
+Each composer has their timeline which is used to communication with their fans.
+
 
 # 🎧 Home
 
