@@ -1,10 +1,12 @@
 # 🎧 login page
 If you connect to 'NARINATO', you will see login page
 In this page, you can login or join to 'NARINATO'
+
 [[images/login.png]]
 
 # 🎧 Join page
 If you click a 'join' button, you can write down information. Then, you can join to 'NARINATO'
+
 [[images/join.png]]
 
 # 🎧 Home page
@@ -37,12 +39,12 @@ In this page, you can search video too.
 When composers upload video, they set their video's category.
 You can search video using 'category'.
 (There are many categories like 'cheer', 'Anger', 'Dear', ... etc)
-// search page image
+[[images/search_page.png]]
 
 If you select a category, just click a 'search' button.
 Then, you can see video list which have that category.
 If you like any video in the list, you can click on them to view them.
-// search page result image
+[[images/search_page_result.png]]
 
 # Composer
 You can randomly get recommended for several composers.
