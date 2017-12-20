@@ -57,8 +57,7 @@ If you like any video in the list, you can click on them to view them.
 You can randomly get recommended for several composers.
 If you click any composer, individual page of the composer who you click will show.
 
-[[images/composer.png]]
-[[images/composer.png]]
+[[images/composer_origin.png]]
 
 # Individual page
 This page is not visible in any category.
@@ -93,6 +92,8 @@ A new video is uploaded at page.
 But if you are not composer, you can't upload video.
 
 [[images/user_write.png]]
+
+## write
 
 # Home
 
