@@ -172,6 +172,6 @@ Then, the message which you leave is added to timeline.
 ## 🌹 Play video
 Actually you can watch video anywhere through 'Ranking', 'Search' or 'Composer's individual page'.
 
-[[images/timeline_result.png]]
+[[images/play_video.png]]
 
 
