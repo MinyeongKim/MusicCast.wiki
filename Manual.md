@@ -52,7 +52,27 @@ If you click any composer, individual page of the composer who you click will sh
 # Individual page
 This page is not visible in any category.
 But you can access the individual page of the composer who you like anywhere.
+If you are not composer, you can access the individual page which any composer has through search or following composers.
+If you are composer, you can access your page directly anywhere.
+Just click 'composer'.
+// Home_forComposer image
 
+Then move individual page of you.
+In the individual page, you can see many videos which composer upload whether you are just user or composer.
+// individual image
 
+Composer can upload, modify and delete videos.
+In your page, click a 'write' button.
+
+Find a video which you want to upload at page and upload it.
+// composer_write_video image
+
+Then, write content
+// composer_write_post image
+
+But if you are not composer, you can't upload video.
+// user write image
+
+# Home
 
 
